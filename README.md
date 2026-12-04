@@ -13,7 +13,6 @@ The projects on this profile are independent work. None of them use employer or 
 - **[taxi-kpi-semantic-layer](https://github.com/JoeAbad-hue/taxi-kpi-semantic-layer)**: fleet KPIs defined once in YAML and compiled to DuckDB SQL, with a data-quality layer that blocks bad rows before they reach a report.
 - **[llm-truthfulness-drift](https://github.com/JoeAbad-hue/llm-truthfulness-drift)**: measures how truthful small language models are and separates real regressions from sampling noise when an evaluation is rerun a week later.
 
-All six run on simulated data shaped like well-known public datasets, so every result can be checked against a known truth. Each README explains the data and how to swap in the real files.
 
 **Tools:** Python (pandas, scikit-learn, statsmodels), SQL (DuckDB), Excel (VBA), Tableau
 

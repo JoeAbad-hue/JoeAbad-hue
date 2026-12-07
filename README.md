@@ -17,8 +17,9 @@ The projects on this profile are independent work. None of them use employer or 
 - **[coffee-shop-market-sizing](https://github.com/JoeAbad-hue/coffee-shop-market-sizing)**: which counties can support another coffee shop? A county-level demand model with Monte Carlo uncertainty, a shortlist ranked by pessimistic headroom, and a tornado chart of the assumptions that matter.
 - **[taxi-kpi-semantic-layer](https://github.com/JoeAbad-hue/taxi-kpi-semantic-layer)**: fleet KPIs defined once in YAML and compiled to DuckDB SQL, with a data-quality layer that blocks bad rows before they reach a report.
 - **[llm-truthfulness-drift](https://github.com/JoeAbad-hue/llm-truthfulness-drift)**: measures how truthful small language models are and separates real regressions from sampling noise when an evaluation is rerun a week later.
+- **[salary-benchmarking](https://github.com/JoeAbad-hue/salary-benchmarking)**: what should a role pay, and are women paid fairly for the same work? A calibrated salary model, SQL salary bands, an Excel band calculator, and a pay-equity audit that finds a 3.5% adjusted gap and a larger promotion gap.
 
-All six run on simulated data shaped like well-known public datasets, so every result can be checked against a known truth. Each README explains the data and how to swap in the real files.
+All seven run on simulated data, so every result can be checked against a known truth. Each README explains how the data was built and what changes with real data.
 
 ## Tools
 
@@ -40,4 +41,4 @@ All six run on simulated data shaped like well-known public datasets, so every r
 
 - **Methods**
 
-  <img src="https://img.shields.io/badge/A%2FB_testing-2E3440?style=for-the-badge" alt="A/B testing"> <img src="https://img.shields.io/badge/Uplift_modelling-2E3440?style=for-the-badge" alt="Uplift modelling"> <img src="https://img.shields.io/badge/Price_elasticity-2E3440?style=for-the-badge" alt="Price elasticity"> <img src="https://img.shields.io/badge/Monte_Carlo_simulation-2E3440?style=for-the-badge" alt="Monte Carlo simulation"> <img src="https://img.shields.io/badge/KPI_design-2E3440?style=for-the-badge" alt="KPI design"> <img src="https://img.shields.io/badge/LLM_evaluation-2E3440?style=for-the-badge" alt="LLM evaluation">
+  <img src="https://img.shields.io/badge/A%2FB_testing-2E3440?style=for-the-badge" alt="A/B testing"> <img src="https://img.shields.io/badge/Uplift_modelling-2E3440?style=for-the-badge" alt="Uplift modelling"> <img src="https://img.shields.io/badge/Price_elasticity-2E3440?style=for-the-badge" alt="Price elasticity"> <img src="https://img.shields.io/badge/Monte_Carlo_simulation-2E3440?style=for-the-badge" alt="Monte Carlo simulation"> <img src="https://img.shields.io/badge/KPI_design-2E3440?style=for-the-badge" alt="KPI design"> <img src="https://img.shields.io/badge/Salary_modelling-2E3440?style=for-the-badge" alt="Salary modelling"> <img src="https://img.shields.io/badge/Pay_equity_analysis-2E3440?style=for-the-badge" alt="Pay equity analysis"> <img src="https://img.shields.io/badge/LLM_evaluation-2E3440?style=for-the-badge" alt="LLM evaluation">
